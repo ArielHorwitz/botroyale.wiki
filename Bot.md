@@ -24,7 +24,7 @@ On every step in our turn we will be called `poll_action` which must return an `
 
 
 # Writing a Bot
-All modules in the `bots` package are imported automatically, and searched for the attributes `BOT = BotClass` or `BOTS = [BotClass1, BotClass2]`. The classes `BotClass`, `BotClass1`, and `BotClass2` may be automatically recognized as bots if they inherit from `BaseBot`.
+All modules in the `bots` package are imported automatically, and searched for the attributes `BOT` (a bot class) or `BOTS` (a list of bot classes). Simply add `BOT = MyBotClass` or `BOTS = [MyBotClass1, MyBotClass2]` to the module.
 
 It is recommended to learn the following modules and classes:
 - BaseBot from `api.bots` (the base class for our bot)
