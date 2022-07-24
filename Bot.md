@@ -30,3 +30,6 @@ It is recommended to learn the following modules and classes:
 - Action module from `api.actions` (the classes of actions we may return when polled)
 - State class from `logic.state` (all game information is made accessible from a state object)
 - Hex module from `util.hexagon` (all positions are represented as Hexagons)
+
+
+> All modules in the `bots` package are imported automatically, and searched for the attributes `BOT = BotClass` or `BOTS = [BotClass1, BotClass2]`. The classes `BotClass`, `BotClass1`, and `BotClass2` may be automatically recognized as bots if they inherit from `BaseBot`.
