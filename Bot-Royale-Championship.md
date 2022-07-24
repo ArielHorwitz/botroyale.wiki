@@ -2,12 +2,11 @@ The **BRC** is a series of events meant to foster competition among bot develope
 
 Please note that BRC is still a new concept -- this page is tentative.
 
-# Competing
+# How To Compete
 > Remember! The bots are competing, humans are only there to watch.
 
-A special branch `competition/BRC#` will be created in advance as the official version that will be played during the event. It is recommended to write and test your bots on this branch if they are to compete.
+A special (protected) branch `competition/BRC#` will be created in advance as the official version that will be played during the event. It is recommended to write and test your bots off of this branch if they are to compete.
 
-To compete in BRC:
 1. Write a bot following the _code rules_.
 2. Push to a new branch in the public repository.
 3. Make a pull request into the `competition/BRC#` branch of the event.
