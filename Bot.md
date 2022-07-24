@@ -19,17 +19,15 @@ For example, here are only a few of the more commonly important attributes avail
 
 # Poll Action
 
-On every step in our turn we will be called `poll_action` which must return an `Action`. If we return an `Idle` action or any action that is illegal to play in the current state, our turn will end and the battle will proceed to poll other bots until our next turn.
+On every step in our turn we will be called `poll_action` which must return an `Action`. If we return an _idle_ action or any action that is illegal to play in the current state, our turn will end and the battle will proceed to poll other bots until our next turn.
 
 
 
-***
+# Writing a Bot
+All modules in the `bots` package are imported automatically, and searched for the attributes `BOT = BotClass` or `BOTS = [BotClass1, BotClass2]`. The classes `BotClass`, `BotClass1`, and `BotClass2` may be automatically recognized as bots if they inherit from `BaseBot`.
 
 It is recommended to learn the following modules and classes:
 - BaseBot from `api.bots` (the base class for our bot)
 - Action module from `api.actions` (the classes of actions we may return when polled)
 - State class from `logic.state` (all game information is made accessible from a state object)
 - Hex module from `util.hexagon` (all positions are represented as Hexagons)
-
-
-> All modules in the `bots` package are imported automatically, and searched for the attributes `BOT = BotClass` or `BOTS = [BotClass1, BotClass2]`. The classes `BotClass`, `BotClass1`, and `BotClass2` may be automatically recognized as bots if they inherit from `BaseBot`.
