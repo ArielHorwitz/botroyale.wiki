@@ -25,7 +25,7 @@ For example, let's imagine we start a new round and the turn order is `[2, 1]`. 
 In every step of a unit's turn, the battle polls for an action.
 - **Move, 10 AP**: Move myself to an adjascent tile (1 distance away) from my position.
 - **Jump, 40 AP**: Move myself to a new tile 2 distance away from my position.
-- **Push, 30 AP**: Move another unit that is adjascent to me, to a new tile that is adjascent from their position.
+- **Push, 30 AP**: Move another unit that is adjascent to me, in a straight line to a new tile that is adjascent from their position.
 
 
 # Rules
