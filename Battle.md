@@ -26,3 +26,10 @@ In every step of a unit's turn, the battle polls for an action.
 - **Move, 10 AP**: Move myself to an adjascent tile (1 distance away) from my position.
 - **Jump, 40 AP**: Move myself to a new tile 2 distance away from my position.
 - **Push, 30 AP**: Move another unit that is adjascent to me, to a new tile that is adjascent from their position.
+
+
+# Rules
+
+The rules of the game can be summarized as follows:
+- A unit may not share a tile with a wall or another unit (dead or alive).
+- A unit standing on a pit or outside the ring of death will die.
