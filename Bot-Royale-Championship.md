@@ -15,7 +15,6 @@ A special (protected) branch `competition/BRC#` will be created in advance as th
 This must be completed before the registration deadline, ensuring the the code can be inspected and reviewed to comply with the rules before the event.
 
 # Code Rules
-- All bot code and data must be contained in a single module in the `bots` package.
 - Bots may not print to console (or cause output to the console) by any means other than the `BaseBot.logger()` method.
 - Bots are not to use unintended exploits, such as accessing attributes that were not meant to be exposed or modifying attributes that were not meant to be modifiable.
 
