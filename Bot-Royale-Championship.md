@@ -20,7 +20,7 @@ This must be completed before the registration deadline, ensuring the the code c
 
 # Competition Rules
 - A bot found to be breaking the _code rules_ will be instantly disqualified from the event.
-- A bot that crashes for any reason will be instantly disqualified from the event.
+- A bot that crashes (or causes a crash) for any reason will be instantly disqualified from the event.
 - The blocking time (of code execution) over a bot's whole turn (i.e. regarless of how many steps the turn takes):
   * for longer than 20 seconds will be instantly disqualified from the event.
   * for longer than 10 seconds will be killed in game.
