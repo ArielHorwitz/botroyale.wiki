@@ -17,6 +17,7 @@ This must be completed before the registration deadline, ensuring the the code c
 # Code Rules
 - Bots may not print to console (or cause output to the console) by any means other than the `BaseBot.logger()` method.
 - Bots are not to use unintended exploits, such as accessing attributes that were not meant to be exposed or modifying attributes that were not meant to be modifiable.
+- Bots are not allowed to "cooperate" (specifically, they may not understand what class is any particular unit).
 
 # Competition Rules
 - All bots must pass the `timing_test` from `logic.battle`, as part of the event (right before the games start).
