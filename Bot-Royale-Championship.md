@@ -20,7 +20,8 @@ This must be completed before the registration deadline, ensuring the the code c
 - Bots are not allowed to "cooperate" (specifically, they may not understand what class is any particular unit).
 
 # Competition Rules
-- All bots must pass the `timing_test` from `logic.battle`, as part of the event (right before the games start).
+- All bots must pass the bot time test for competition from the CLI, as part of the event (right before the games start).
+  - To run this test, set "gui.cli" in settings as "true", and run from terminal.
 - A bot found to be breaking the _code rules_ will be instantly disqualified from the event.
 - A bot that crashes (or causes a crash) for any reason will be instantly disqualified from the event.
 - If the blocking time (of code execution) over a bot's whole turn (i.e. regarless of how many steps the turn takes) is longer than 20 seconds, it will be instantly disqualified from the event.
