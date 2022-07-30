@@ -24,4 +24,4 @@ This must be completed before the registration deadline, ensuring the the code c
   - To run this test, set "gui.cli" in settings as "true", and run from terminal.
 - A bot found to be breaking the _code rules_ will be instantly disqualified from the event.
 - A bot that crashes (or causes a crash) for any reason will be instantly disqualified from the event.
-- If the blocking time (of code execution) over a bot's whole turn (i.e. regarless of how many steps the turn takes) is longer than 20 seconds, it will be instantly disqualified from the event.
+- If the blocking time (of code execution) over a bot's whole turn (i.e. regarless of how many steps the turn takes) is longer than 10 seconds, it will be instantly disqualified from the event.
